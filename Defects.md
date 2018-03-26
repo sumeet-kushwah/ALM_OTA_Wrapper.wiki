@@ -53,7 +53,7 @@ Console.WriteLine("Defect Attached to testset test is : " + bug1.Summary);<br/>
 }<br/>
 
 ### Add attachments to defects
-List&lt;String&gt; Attach = new List<String>();<br/>
+List&lt;String&gt; Attach = new List&lt;String&gt;();<br/>
 Attach.Add("C:\\Temp\\ALMUPLOAD\\DOC1.txt");<br/>
 Attach.Add("C:\\Temp\\ALMUPLOAD\\DOC2.docx");<br/>
 Attach.Add("C:\\Temp\\ALMUPLOAD\\DOC3.xlsx");<br/>
