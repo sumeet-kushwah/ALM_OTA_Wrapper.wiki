@@ -72,7 +72,7 @@ aLM_CORE.Defect.DeleteAllAttachments(bug);
 aLM_CORE.Defect.UpdateFieldValue(bug, "BG_STATUS", "Closed");
  
 ### Find defect with ID
-bug = aLM_CORE.Defect.GetObjectWithID(Convert.ToInt32(bug.ID));
+bug = aLM_CORE.Defect.GetObjectWithID(Convert.ToInt32(bug_ID));
 
 ### Delete a defect
 aLM_CORE.Defect.Delete(bug);
