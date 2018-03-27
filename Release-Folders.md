@@ -5,7 +5,7 @@ TDAPIOLELib.ReleaseFolder releaseFolder = aLM_CORE.Releases.ReleaseFolders.Creat
 TDAPIOLELib.ReleaseFolder releaseFolder1 = aLM_CORE.Releases.ReleaseFolders.CreateNewFolderPath("Releases\\Dummy1\\Dummy2\\Dummy3\\Dummy4\\Dummy6");
 
 ### Add attachments to release folders
-List&lt;String&gt; Attach = new List<String>();<br/>
+List&lt;String&gt; Attach = new List&lt;String&gt;();<br/>
 Attach.Add("C:\\Temp\\ALMUPLOAD\\DOC1.txt");<br/>
 Attach.Add("C:\\Temp\\ALMUPLOAD\\DOC2.docx");<br/>
 Attach.Add("C:\\Temp\\ALMUPLOAD\\DOC3.xlsx");<br/>
